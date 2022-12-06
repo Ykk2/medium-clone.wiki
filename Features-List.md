@@ -1,5 +1,3 @@
-# medium-clone
-
 # MVP List
 
 Hard, a Medium clone, is a website platform where users can publish online blog content.
@@ -24,12 +22,10 @@ Hard, a Medium clone, is a website platform where users can publish online blog 
 * All users can view comments on stories.
 * Once commented, users cannot comment again unless they delete theirs.
 
-
 ## 4. Follows + Feed
 
 * Logged in users can follow other users.
 * Logged in users can view a personalized feed of stories from the users they follow.
-
 
 ## 5. Likes
 
