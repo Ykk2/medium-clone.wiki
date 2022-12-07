@@ -489,7 +489,7 @@
     ```json
     ```
  
-### Update claps by story id and user id
+### Delete claps by story id and user id
 
 * Require Authentication:
 * Request
@@ -509,7 +509,7 @@
     ```json
     ```
  
-### Update claps by response id and user id
+### Delete claps by response id and user id
 
 * Require Authentication:
 * Request
