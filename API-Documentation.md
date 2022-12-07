@@ -12,12 +12,16 @@
 
     ```json
     ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Log in a User
 
 * Require Authentication:
@@ -28,12 +32,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Sign in a User
 
 * Require Authentication:
@@ -44,12 +54,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
-  
+
+    ```json
+    ```
+   
 ### Update user
 
 * Require Authentication:
@@ -60,12 +76,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Delete user
 
 * Require Authentication:
@@ -76,12 +98,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ## STORY
 
 ### Get all stories
@@ -94,12 +122,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Get all stories by authors the user is following
 
 * Require Authentication:
@@ -110,12 +144,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Get all stories by tag
 
 * Require Authentication:
@@ -126,12 +166,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Get story by id
 
 * Require Authentication:
@@ -142,12 +188,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Get top 6 stories by number of claps
 
 * Require Authentication:
@@ -158,12 +210,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Create a new story
 
 * Require Authentication:
@@ -174,12 +232,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Update story by story id
 
 * Require Authentication:
@@ -190,12 +254,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Delete story
 
 * Require Authentication:
@@ -206,12 +276,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 
 ## RESPONSES
 
@@ -225,12 +301,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Get responses to response by parentResponseId
 
 * Require Authentication:
@@ -241,12 +323,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Create a response by story id
 
 * Require Authentication:
@@ -257,12 +345,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Create a response by response id
 
 * Require Authentication:
@@ -273,12 +367,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Update response by story id
 
 * Require Authentication:
@@ -289,12 +389,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Update a response by response id
 
 * Require Authentication:
@@ -305,12 +411,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Delete response
 
 * Require Authentication:
@@ -321,12 +433,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 
 ## Follows
 
@@ -340,12 +458,18 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Update follows by user id
 
 * Require Authentication:
@@ -354,12 +478,18 @@
   * URL: 
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 
 ## Claps
 
@@ -371,12 +501,18 @@
   * URL: 
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Add claps by response id and user id
 
 * Require Authentication:
@@ -385,12 +521,18 @@
   * URL: 
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Update claps by story id and user id
 
 * Require Authentication:
@@ -399,12 +541,18 @@
   * URL: 
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 ### Update claps by response id and user id
 
 * Require Authentication:
@@ -413,10 +561,16 @@
   * URL: 
   * Body: 
 
+    ```json
+    ```
+ 
 * Successful Response
   * Status Code: 
   * Headers:
     * Content-Type: application/json
   * Body:
 
+    ```json
+    ```
+ 
 
