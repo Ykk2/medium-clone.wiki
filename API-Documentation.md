@@ -20,7 +20,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 ### Log in a User
 
@@ -33,7 +33,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -42,7 +42,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 ### Sign in a User
 
@@ -55,7 +55,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -64,7 +64,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 ### Update user
 
@@ -77,7 +77,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -86,7 +86,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 ### Delete user
 
@@ -99,7 +99,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -108,7 +108,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 ## STORY
 
