@@ -134,6 +134,29 @@
 
     ```json
     ```
+
+### Get all stories by current user
+
+* Require Authentication:
+* Request
+  * Method: GET
+  * URL: /api/stories/:username
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    
+    ```
+ 
+* Successful Response
+  * Status Code: 
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    ```
  
 ### Get all stories by authors the user is following
 
@@ -184,7 +207,7 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/stories/:storyId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -206,7 +229,7 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/stories/trending
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -228,7 +251,7 @@
 * Require Authentication:
 * Request
   * Method: POST
-  * URL: 
+  * URL: /api/stories/new
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -250,7 +273,7 @@
 * Require Authentication:
 * Request
   * Method: PUT
-  * URL: 
+  * URL: /api/stories/:storyId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -272,7 +295,7 @@
 * Require Authentication:
 * Request
   * Method: DELETE
-  * URL: 
+  * URL: /api/stories/:storyId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -297,7 +320,7 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/responses/:storyId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -319,7 +342,7 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/responses/:userId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -341,7 +364,7 @@
 * Require Authentication:
 * Request
   * Method: POST
-  * URL: 
+  * URL: /api/responses/:storyId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -363,7 +386,7 @@
 * Require Authentication:
 * Request
   * Method: PUT
-  * URL: 
+  * URL: /api/responses/:responseId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -385,7 +408,7 @@
 * Require Authentication:
 * Request
   * Method: DELETE
-  * URL: 
+  * URL: /api/responses/:storyId
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -410,7 +433,7 @@
 * Require Authentication:
 * Request
   * Method: POST
-  * URL: 
+  * URL: /api/:userId/following
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -432,7 +455,7 @@
 * Require Authentication:
 * Request
   * Method: PUT
-  * URL: 
+  * URL: /api/:userId/following
   * Body: 
 
     ```json
@@ -455,7 +478,7 @@
 * Require Authentication:
 * Request
   * Method: POST
-  * URL: 
+  * URL: /api/claps/:storyId
   * Body: 
 
     ```json
@@ -475,7 +498,7 @@
 * Require Authentication:
 * Request
   * Method: POST
-  * URL: 
+  * URL: /api/claps/:responseId
   * Body: 
 
     ```json
@@ -495,7 +518,7 @@
 * Require Authentication:
 * Request
   * Method: PUT
-  * URL: 
+  * URL: /api/claps/:storyId
   * Body: 
 
     ```json
@@ -515,7 +538,7 @@
 * Require Authentication:
 * Request
   * Method: PUT
-  * URL: 
+  * URL: /api/claps/:userId
   * Body: 
 
     ```json
