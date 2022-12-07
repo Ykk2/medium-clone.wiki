@@ -313,6 +313,28 @@
     ```json
     ```
 
+### Get all responses by user id
+
+* Require Authentication:
+* Request
+  * Method: GET
+  * URL: 
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    ```
+ 
+* Successful Response
+  * Status Code: 
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    ```
+
 ### Create a response by story id
 
 * Require Authentication:
