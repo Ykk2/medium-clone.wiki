@@ -1,4 +1,5 @@
 ## USER
+
 #Get user by id
 
 #Update user
@@ -7,6 +8,7 @@
 
 
 ## STORY
+
 # Get all stories
 
 # Get all stories by authors the user is following
@@ -22,6 +24,7 @@
 # Update story by story id
 
 # Delete story
+
 
 ## RESPONSES
 
@@ -45,6 +48,7 @@
 #Add new follows by user id
 
 #Update follows by user id
+
 
 ## Claps
 
