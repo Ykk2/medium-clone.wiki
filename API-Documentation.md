@@ -1,4 +1,4 @@
-```## USER
+## USER
 
 ### Get current User
 
