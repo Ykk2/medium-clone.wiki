@@ -120,11 +120,6 @@
   * URL: /api/stories/all
   * Headers:
     * Content-Type: application/json
-  * Body: 
-
-    ```json
-    
-    ```
  
 * Successful Response
   * Status Code: 
@@ -133,6 +128,26 @@
   * Body:
 
     ```json
+    {
+    Stories: [
+        {
+            "Story" : {
+                "UserId" : 1,
+                "Story": "Story Body Goes Here",
+                "Tag": "Education",
+                "Title": "Story Title goes here",
+                "Image": "url",
+                "createdAt": mm/dd/yyyy,
+            },
+            "User": {
+                "userId": 1,
+                "firstName": "John",
+                "lastName": "Doe",
+                "profileImage": "url"
+            }
+        }
+    ]
+}
     ```
 
 ### Get all stories by current user
