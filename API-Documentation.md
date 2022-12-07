@@ -92,7 +92,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: DELETE
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -116,7 +116,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -138,7 +138,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -160,7 +160,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -182,7 +182,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -204,7 +204,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -226,7 +226,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: POST
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -248,7 +248,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: PUT
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -270,7 +270,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: DELETE
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -295,7 +295,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -317,7 +317,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: GET
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -339,7 +339,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: POST
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -361,7 +361,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: POST
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -383,7 +383,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: PUT
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -405,7 +405,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: PUT
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -427,7 +427,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: DELETE
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -452,7 +452,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: POST
   * URL: 
   * Headers:
     * Content-Type: application/json
@@ -474,7 +474,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: PUT
   * URL: 
   * Body: 
 
@@ -497,7 +497,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: POST
   * URL: 
   * Body: 
 
@@ -517,7 +517,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: POST
   * URL: 
   * Body: 
 
@@ -537,7 +537,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: PUT
   * URL: 
   * Body: 
 
@@ -557,7 +557,7 @@
 
 * Require Authentication:
 * Request
-  * Method: 
+  * Method: PUT
   * URL: 
   * Body: 
 
