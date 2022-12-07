@@ -10,6 +10,8 @@
     * Content-Type: application/json
   * Body: 
 
+    ```json
+    ```
 * Successful Response
   * Status Code: 
   * Headers:
