@@ -128,8 +128,8 @@
   * Body:
 
     ```json
-    {
-    Stories: [
+{
+    "Stories": [
         {
             "Story" : {
                 "UserId" : 1,
@@ -148,6 +148,7 @@
         }
     ]
 }
+
     ```
 
 ### Get all stories by current user
