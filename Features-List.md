@@ -28,5 +28,6 @@ Hard, a Medium clone, is a website platform where users can publish online blog 
 
 ## 5. Claps
 
-* Logged in users can clap/unclap a story that is not their own.
-* All users can view how many claps a story has.
+* Logged in users can clap/unclap a story.
+* Logged in users can clap/unclap a comment.
+* All users can view how many claps a story or comment has.
