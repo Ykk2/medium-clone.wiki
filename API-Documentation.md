@@ -117,12 +117,13 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/stories/all
   * Headers:
     * Content-Type: application/json
   * Body: 
 
     ```json
+    
     ```
  
 * Successful Response
@@ -139,7 +140,7 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/stories/:userId/following
   * Headers:
     * Content-Type: application/json
   * Body: 
@@ -161,7 +162,7 @@
 * Require Authentication:
 * Request
   * Method: GET
-  * URL: 
+  * URL: /api/stories/:tag
   * Headers:
     * Content-Type: application/json
   * Body: 
