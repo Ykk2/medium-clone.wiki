@@ -127,8 +127,8 @@
     * Content-Type: application/json
   * Body:
 
-    ```json
-{
+```json
+   {
     "Stories": [
         {
             "Story" : {
@@ -147,9 +147,8 @@
             }
         }
     ]
-}
-
-    ```
+} 
+```
 
 ### Get all stories by current user
 
