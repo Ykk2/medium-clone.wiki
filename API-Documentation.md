@@ -491,7 +491,7 @@
 
 ```json
 {
-    Responses: [
+    "Responses": [
         {
             "id": 1,
             "body": "body",
@@ -525,7 +525,7 @@
 
 ```json
 {
-    Responses: [
+    "Responses": [
         {
             "id": 1,
             "body": "body",
