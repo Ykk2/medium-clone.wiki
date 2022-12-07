@@ -207,7 +207,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
