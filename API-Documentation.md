@@ -162,8 +162,7 @@
 
 ```json
 
-
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -195,7 +194,6 @@
         }
     ]
 }
-
 ```
 
 ### Get all stories by authors the user is following
@@ -252,7 +250,7 @@
 
 ```json
 
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -294,8 +292,7 @@
 * Body:
 
 ```json
-
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -328,9 +325,7 @@
                 "totalClaps": 10
             }
         }
-
-
-    ```
+```
 
 ### Get top 6 stories by number of claps
 
@@ -343,7 +338,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -372,7 +367,7 @@
         }
     ]
 }
-    ```
+```
 
 ### Create a new story
 
@@ -391,7 +386,7 @@
         "image" : "url",
         "tag" : "tag"
     }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -408,8 +403,7 @@
         "image" : "url",
         "createdAt" : "mm/dd/yyyy"
      }
-
-    ```
+```
 
 ### Update story by story id
 
@@ -428,7 +422,7 @@
         "image" : "url",
         "tag" : "tag"
     }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -445,7 +439,7 @@
         "image" : "url",
         "createdAt" : "mm/dd/yyyy"
      }
-    ```
+```
 
 ### Delete story
 
@@ -458,7 +452,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -471,7 +465,7 @@
     "message": "Successfully Deleted",
     "statusCode" : 200
 }
-    ```
+```
 
 
 ## RESPONSES
@@ -487,7 +481,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -508,7 +502,7 @@
         }
     ]
 }
-    ```
+```
 
 ### Get all responses by user id
 
@@ -521,7 +515,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -542,7 +536,7 @@
         }
     ]
 }
-    ```
+```
 
 ### Create a response by story id
 
@@ -560,7 +554,7 @@
     "userId" : "userId",
     "storyId" : "storyId"
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -577,7 +571,7 @@
             "createdAt" : "mm/dd/yyyy",
             "updatedAt" : "mm/dd/yyyy"
         }
-    ```
+```
 
 ### Update a response by response id
 
@@ -593,7 +587,7 @@
 {
     "body": "body",
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -610,7 +604,7 @@
             "createdAt" : "mm/dd/yyyy",
             "updatedAt" : "mm/dd/yyyy"
         }
-    ```
+```
 
 ### Delete response
 
@@ -623,7 +617,7 @@
 * Body:
 
 ```json
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -636,7 +630,7 @@
     "messsage" : "Successfully deleted",
     "statusCode" : 200
 }
-    ```
+```
 
 
 ## Follows
@@ -655,7 +649,7 @@
 {
     "followedId" : 10
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -668,7 +662,7 @@
     "followerId" : 4,
     "followedId" : 10
 }
-    ```
+```
 
 ### Delete  follows by user id
 
@@ -682,7 +676,7 @@
 {
     "followedId" : 10
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -695,7 +689,7 @@
     "message" : "User unfollowed",
     "statusCode": 200
 }
-    ```
+```
 
 
 ## Claps
@@ -713,7 +707,7 @@
     "storyId" : 1,
     "userId" : 2
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -729,7 +723,7 @@
     "createdAt" : "mm/dd/yyyy",
     "updatedAt" : "mm/dd/yyyy"
 }
-    ```
+```
 
 ### Add claps by response id and user id
 
@@ -744,7 +738,7 @@
     "userId" : 2,
     "responseId" : 1
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -760,7 +754,7 @@
     "createdAt" : "mm/dd/yyyy",
     "updatedAt" : "mm/dd/yyyy"
 }
-    ```
+```
 
 ### Delete claps by story id and user id
 
@@ -775,7 +769,7 @@
     "storyId" : 1,
     "userId" : 2
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -788,7 +782,7 @@
     "message" : "Successfully unclapped",
     "statusCode" : 200
 }
-    ```
+```
 
 ### Delete claps by response id and user id
 
@@ -803,7 +797,7 @@
     "userId" : 2,
     "responseId" : 1
 }
-    ```
+```
 
 * Successful Response
 * Status Code:
@@ -816,4 +810,4 @@
     "message" : "Successfully unclapped",
     "statusCode" : 200
 }
-    ```
+```
