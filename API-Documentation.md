@@ -1,10 +1,10 @@
 ## USER
 
-#Get user by id
+# Get user by id
 
-#Update user
+# Update user
 
-#Delete user
+# Delete user
 
 
 ## STORY
