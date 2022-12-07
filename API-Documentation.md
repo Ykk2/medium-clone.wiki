@@ -334,51 +334,7 @@
 
     ```json
     ```
- 
-### Create a response by response id
 
-* Require Authentication:
-* Request
-  * Method: POST
-  * URL: 
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-
-    ```json
-    ```
- 
-* Successful Response
-  * Status Code: 
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    ```
- 
-### Update response by story id
-
-* Require Authentication:
-* Request
-  * Method: PUT
-  * URL: 
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-
-    ```json
-    ```
- 
-* Successful Response
-  * Status Code: 
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    ```
- 
 ### Update a response by response id
 
 * Require Authentication:
