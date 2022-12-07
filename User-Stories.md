@@ -31,4 +31,5 @@
 ## 5. Claps
 
 * I expect every individual page to have a counter keeping track of the number of claps + comments for the specific page.
+* Also, expect every individual comment to have the same counter.
 * If I click on the clap button, I expect the number of claps to increase by 1 and render that information immediately. 
