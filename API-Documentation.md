@@ -137,7 +137,7 @@
                 "Tag": "Education",
                 "Title": "Story Title goes here",
                 "Image": "url",
-                "createdAt": mm/dd/yyyy,
+                "createdAt": "mm/dd/yyyy",
             },
             "User": {
                 "userId": 1,
