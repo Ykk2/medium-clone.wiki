@@ -171,8 +171,32 @@
     * Content-Type: application/json
   * Body:
 
-    ```json
-    ```
+```json
+
+{
+    "Stories": [
+        {
+            "Story" : {
+                "UserId" : 1,
+                "Story": "Story Body Goes Here",
+                "Tag": "Education",
+                "Title": "Story Title goes here",
+                "Image": "url",
+                "createdAt": "mm/dd/yyyy",
+            },
+
+            "Responses": {
+                "totalResponses": 10
+            },
+
+            "Claps" : {
+                "totalClaps": 10
+            }
+        }
+    ]
+}
+
+```
  
 ### Get all stories by authors the user is following
 
