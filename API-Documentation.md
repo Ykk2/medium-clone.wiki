@@ -312,29 +312,7 @@
 
     ```json
     ```
- 
-### Get responses to response by parentResponseId
 
-* Require Authentication:
-* Request
-  * Method: GET
-  * URL: 
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-
-    ```json
-    ```
- 
-* Successful Response
-  * Status Code: 
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    ```
- 
 ### Create a response by story id
 
 * Require Authentication:
