@@ -13,7 +13,7 @@
 * Successful Response
      * Status Code: 200
      * Headers:
-          * Content - Type: application / json
+          * Content-Type: application/json
      * Body:
 
 ```json
