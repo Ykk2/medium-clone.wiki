@@ -20,50 +20,23 @@
 * Body:
 
 ```json
-```
-
-### Log in a User
-
-* Require Authentication:
-* Request
-* Method: POST
-* URL:
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
-
-* Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
-
-### Sign in a User
-
-* Require Authentication:
-* Request
-* Method: POST
-* URL:
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
-
-* Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
+{
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "profileImage": "profilepic.url",
+    "bio": "about me",
+    "Stories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Story Title",
+      "image": "imageurl.url",
+      "story": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "createdAt": "2022-11-11 11:11:11"
+    }
+  ]
+}
 ```
 
 ### Update user
