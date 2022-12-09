@@ -125,7 +125,12 @@
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
                 "updatedAt": "mm/dd/yyyy"
-            }
+            },
+             "User": {
+                "id": 1,
+                "firstName": "John",
+                "lastName": "Doe"
+             }
         }
     ]
 }
@@ -160,7 +165,12 @@
                 "image": "url",
                 "createdAt": "mm/dd/yyyy",
                 "updatedAt": "mm/dd/yyyy"
-            }
+            },
+             "User": {
+                "id": 1,
+                "firstName": "John",
+                "lastName": "Doe"
+             }
         }
     ]
 }
@@ -194,7 +204,12 @@
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
                 "updatedAt": "mm/dd/yyyy"
-            }
+            },
+             "User": {
+                "id": 1,
+                "firstName": "John",
+                "lastName": "Doe"
+             }
         }
     ]
 }
@@ -227,7 +242,12 @@
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
                 "updatedAt": "mm/dd/yyyy"
-            }
+            },
+             "User": {
+                "id": 1,
+                "firstName": "John",
+                "lastName": "Doe"
+             }
         }
     ]
 }
@@ -267,7 +287,12 @@
 
             "Claps": {
                 "totalClaps": 10
-            }
+            },
+             "User": {
+                "id": 1,
+                "firstName": "John",
+                "lastName": "Doe"
+             }
         }
 ```
 
@@ -298,7 +323,12 @@
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
                 "updatedAt": "mm/dd/yyyy"
-            }
+            },
+             "User": {
+                "id": 1,
+                "firstName": "John",
+                "lastName": "Doe"
+             }
         }
     ]
 }
