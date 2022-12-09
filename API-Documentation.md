@@ -3,12 +3,12 @@
 ### Get current User
 
 * Require Authentication:
-* Request
-* Method: GET
-* URL:
-* Headers:
-    * Content - Type: application / json
-    * Body:
+     * Request
+     * Method: GET
+     * URL:
+     * Headers:
+     * Content - Type: application / json
+     * Body:
 
 ```json
 ```
