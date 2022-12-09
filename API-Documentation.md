@@ -2,22 +2,19 @@
 
 ### Get current User
 
-* Require Authentication:
-     * Request
+* Require Authentication: True
+* Request
      * Method: GET
      * URL:
-     * Headers:
-     * Content - Type: application / json
-     * Body:
-
-```json
-```
+     * Headers: 
+          *Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code: 200
+     * Headers:
+          * Content - Type: application / json
+     * Body:
 
 ```json
 {
@@ -41,64 +38,80 @@
 
 ### Update user
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: PUT
-* URL:
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: PUT
+     * URL:
+     * Headers:
+          *Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 
 ```json
+{
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "profileImage": "profilepic.url",
+    "bio": "about me",
+    "Stories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Story Title",
+      "image": "imageurl.url",
+      "story": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "createdAt": "2022-11-11 11:11:11"
+    }
+  ]
+}
 ```
 
 ### Delete user
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: DELETE
-* URL:
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: DELETE
+     * URL:
+     * Headers:
+          *Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 
 ```json
+{
+     "message" : "Successfully Deleted",
+     "statusCode" : 200
+}
+
 ```
 
 ## STORY
 
 ### Get all stories
 
-* Require Authentication:
+* Require Authentication: False
 * Request
-* Method: GET
-* URL: /api/stories / all
-* Headers:
-* Content - Type: application / json
+     * Method: GET
+     * URL: /api/stories
+     * Headers:
+          * Content - Type: application/json
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code:
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 
 ```json
 {
@@ -120,23 +133,19 @@
 
 ### Get all stories by current user
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: GET
-* URL: /api/stories /: username
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-
-```
+     * Method: GET
+          * URL: /api/stories/:userId
+     * Headers:
+          *Content-Type: application/json
+* Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 
 ```json
 
@@ -144,21 +153,13 @@
     "Stories": [
         {
             "Story": {
-                "UserId": 1,
-                "Story": "Story Body Goes Here",
-                "Tag": "Education",
-                "Title": "Story Title goes here",
-                "Image": "url",
+                "userId": 1,
+                "story": "Story Body Goes Here",
+                "tag": "Education",
+                "title": "Story Title goes here",
+                "image": "url",
                 "createdAt": "mm/dd/yyyy",
                 "updatedAt": "mm/dd/yyyy"
-            },
-
-            "Responses": {
-                "totalResponses": 10
-            },
-
-            "Claps": {
-                "totalClaps": 10
             }
         }
     ]
@@ -167,29 +168,26 @@
 
 ### Get all stories by authors the user is following
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: GET
-* URL: /api/stories /: userId / following
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: GET
+     * URL: /api/stories/:userId/following
+     * Headers:
+          * Content-Type: application/json
+* Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 
 ```json
 {
     "Stories": [
         {
             "Story": {
-                "UserId": 1,
+                "UserId": 2,
                 "Story": "Story Body Goes Here",
                 "Tag": "Education",
                 "Title": "Story Title goes here",
@@ -204,24 +202,19 @@
 
 ### Get all stories by tag
 
-* Require Authentication:
+* Require Authentication: False
 * Request
-* Method: GET
-* URL: /api/stories /: tag
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-
-```
+     * Method: GET
+     * URL: /api/stories/:tag
+     * Headers:
+          * Content-Type: application/json
+* Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "Stories": [
@@ -242,22 +235,19 @@
 
 ### Get story by id
 
-* Require Authentication:
+* Require Authentication: False
 * Request
-* Method: GET
-* URL: /api/stories /: storyId
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: GET
+     * URL: /api/stories/:storyId
+     * Headers:
+          * Content-Type: application/json
+* Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 
 ```json
         {
@@ -283,23 +273,19 @@
 
 ### Get top 6 stories by number of claps
 
-* Require Authentication:
+* Require Authentication: False
 * Request
-* Method: GET
-* URL: /api/stories / trending
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: GET
+     * URL: /api/stories/trending
+     * Headers:
+          * Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "Stories": [
@@ -320,14 +306,13 @@
 
 ### Create a new story
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: POST
-* URL: /api/stories / new
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Method: POST
+     * URL: /api/stories/new
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
     {
         "title": "title",
@@ -338,11 +323,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
      {
         "id" : 1,
@@ -357,14 +341,13 @@
 
 ### Update story by story id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: PUT
-* URL: /api/stories /: storyId
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Method: PUT
+     * URL: /api/stories/:storyId
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
         "title": "title",
@@ -375,11 +358,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
     {
         "id" : 1,
@@ -394,23 +376,19 @@
 
 ### Delete story
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: DELETE
-* URL: /api/stories /: storyId
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: DELETE
+     * URL: /api/stories/:storyId
+     * Headers:
+          * Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "message": "Successfully Deleted",
@@ -423,23 +401,19 @@
 
 ### Get all responses by story id
 
-* Require Authentication:
+* Require Authentication: False
 * Request
-* Method: GET
-* URL: /api/responses /: storyId
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: GET
+     * URL: /api/responses/:storyId
+     * Headers:
+          * Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "Responses": [
@@ -457,23 +431,19 @@
 
 ### Get all responses by user id
 
-* Require Authentication:
+* Require Authentication: False
 * Request
-* Method: GET
-* URL: /api/responses /: userId
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: GET
+     * URL: /api/responses/:userId
+     * Headers:
+           * Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "Responses": [
@@ -491,14 +461,13 @@
 
 ### Create a response by story id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: POST
-* URL: /api/responses /: storyId
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Method: POST
+     * URL: /api/responses/:storyId
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "body" : "body"
@@ -506,11 +475,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
  {
             "id": 1,
@@ -524,14 +492,13 @@
 
 ### Update a response by response id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: PUT
-* URL: /api/responses /: responseId
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Method: PUT
+     * URL: /api/responses/:responseId
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "body": "body",
@@ -539,11 +506,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
  {
             "id": 1,
@@ -557,23 +523,19 @@
 
 ### Delete response
 
-* Require Authentication:
+* Require Authentication: 200
 * Request
-* Method: DELETE
-* URL: /api/responses/:responseId
-* Headers:
-* Content - Type: application / json
-* Body:
-
-```json
-```
+     * Method: DELETE
+     * URL: /api/responses/:responseId
+     * Headers:
+          * Content-Type: application/json
+     * Body: None
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers: 
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "messsage" : "Successfully deleted",
@@ -586,14 +548,13 @@
 
 ### Add new follows by user id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: POST
-* URL: /api/: userId / following
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Method: POST
+     * URL: /api/:userId/following
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "followedId" : 10
@@ -601,11 +562,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
    "message": "Successfully followed",
@@ -615,12 +575,11 @@
 
 ### Delete  follows by user id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: DELETE
-* URL: /api/: userId / following
-* Body:
-
+     * Method: DELETE
+     * URL: /api/:userId/following
+     * Body:
 ```json
 {
     "followedId" : 10
@@ -628,11 +587,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "message" : "User unfollowed",
@@ -645,19 +603,18 @@
 
 ### Add claps by story id and user id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: POST
-* URL: /api/:storyId/claps
-* Body: none
+     * Method: POST
+     * URL: /api/:storyId/claps
+     * Body: none
 
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "message" : "Successful Clap",
@@ -667,12 +624,11 @@
 
 ### Add claps by response id and user id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: POST
-* URL: /api/claps /: responseId
-* Body:
-
+     * Method: POST
+     * URL: /api/claps/:responseId
+     * Body:
 ```json
 {
     "userId" : 2,
@@ -681,11 +637,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "id": 10,
@@ -698,12 +653,11 @@
 
 ### Delete claps by story id and user id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: PUT
-* URL: /api/claps /: storyId
-* Body:
-
+     * Method: PUT
+          * URL:/api/claps/:storyId
+     * Body:
 ```json
 {
     "storyId" : 1,
@@ -712,11 +666,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+          * Content-Type: application/json
+     * Body:
 ```json
 {
     "message" : "Successfully unclapped",
@@ -726,12 +679,11 @@
 
 ### Delete claps by response id and user id
 
-* Require Authentication:
+* Require Authentication: True
 * Request
-* Method: PUT
-* URL: /api/claps /: userId
-* Body:
-
+     * Method: PUT
+     * URL: /api/claps/:userId
+     * Body:
 ```json
 {
     "userId" : 2,
@@ -740,11 +692,10 @@
 ```
 
 * Successful Response
-* Status Code:
-* Headers:
-* Content - Type: application / json
-* Body:
-
+     * Status Code: 200
+     * Headers:
+     * Content-Type: application/json
+     * Body:
 ```json
 {
     "message" : "Successfully unclapped",
