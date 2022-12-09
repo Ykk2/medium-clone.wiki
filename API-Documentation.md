@@ -138,12 +138,7 @@
                 "Title": "Story Title goes here",
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
-            },
-            "User": {
-                "userId": 1,
-                "firstName": "John",
-                "lastName": "Doe",
-                "profileImage": "url"
+                "updatedAt": "mm/dd/yyyy"
             }
         }
     ]
@@ -182,6 +177,7 @@
                 "Title": "Story Title goes here",
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
+                "updatedAt": "mm/dd/yyyy"
             },
 
             "Responses": {
@@ -226,12 +222,7 @@
                 "Title": "Story Title goes here",
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
-            },
-            "User": {
-                "userId": 1,
-                "firstName": "John",
-                "lastName": "Doe",
-                "profileImage": "url"
+                "updatedAt": "mm/dd/yyyy"
             }
         }
     ]
@@ -269,12 +260,7 @@
                 "Title": "Story Title goes here",
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
-            },
-            "User": {
-                "userId": 1,
-                "firstName": "John",
-                "lastName": "Doe",
-                "profileImage": "url"
+                "updatedAt": "mm/dd/yyyy"
             }
         }
     ]
@@ -302,12 +288,6 @@
 
 ```json
         {
-            "User": {
-            "firstName": "John",
-            "lastName" : "Doe",
-            "profileImg" : "url",
-            "followers" : 5
-        }
             "Story": {
                 "UserId": 1,
                 "Story": "Story Body Goes Here",
@@ -315,6 +295,7 @@
                 "Title": "Story Title goes here",
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
+                "updatedAt": "mm/dd/yyyy"
             },
 
             "Responses": {
@@ -357,12 +338,7 @@
                 "Title": "Story Title goes here",
                 "Image": "url",
                 "createdAt": "mm/dd/yyyy",
-            },
-            "User": {
-                "userId": 1,
-                "firstName": "John",
-                "lastName": "Doe",
-                "profileImage": "url"
+                "updatedAt": "mm/dd/yyyy"
             }
         }
     ]
@@ -402,6 +378,7 @@
         "story": "story",
         "image" : "url",
         "createdAt" : "mm/dd/yyyy"
+        "updatedAt": "mm/dd/yyyy"
      }
 ```
 
@@ -438,6 +415,7 @@
         "story": "story",
         "image" : "url",
         "createdAt" : "mm/dd/yyyy"
+        "updatedAt": "mm/dd/yyyy"
      }
 ```
 
@@ -550,9 +528,7 @@
 
 ```json
 {
-    "body" : "body",
-    "userId" : "userId",
-    "storyId" : "storyId"
+    "body" : "body"
 }
 ```
 
@@ -659,8 +635,8 @@
 
 ```json
 {
-    "followerId" : 4,
-    "followedId" : 10
+   "message": "Successfully followed",
+   "statusCode": 200
 }
 ```
 
@@ -699,15 +675,9 @@
 * Require Authentication:
 * Request
 * Method: POST
-* URL: /api/claps /: storyId
-* Body:
+* URL: /api/:storyId/claps
+* Body: none
 
-```json
-{
-    "storyId" : 1,
-    "userId" : 2
-}
-```
 
 * Successful Response
 * Status Code:
@@ -717,11 +687,8 @@
 
 ```json
 {
-    "id": 10,
-    "storyId" : 1,
-    "userId" : 2,
-    "createdAt" : "mm/dd/yyyy",
-    "updatedAt" : "mm/dd/yyyy"
+    "message" : "Successful Clap",
+    "statusCode" : 200
 }
 ```
 
