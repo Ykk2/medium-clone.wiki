@@ -6,7 +6,7 @@
 * Request
      * Method: GET
      * URL:
-     * Headers: 
+     * Headers:
           *Content-Type: application/json
      * Body: None
 
