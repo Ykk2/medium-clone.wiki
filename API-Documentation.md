@@ -22,17 +22,7 @@
     "firstName": "John",
     "lastName": "Smith",
     "profileImage": "profilepic.url",
-    "bio": "about me",
-    "Stories": [
-    {
-      "id": 1,
-      "userId": 1,
-      "title": "Story Title",
-      "image": "imageurl.url",
-      "story": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "createdAt": "2022-11-11 11:11:11"
-    }
-  ]
+    "bio": "about me"
 }
 ```
 
@@ -58,17 +48,7 @@
     "firstName": "John",
     "lastName": "Smith",
     "profileImage": "profilepic.url",
-    "bio": "about me",
-    "Stories": [
-    {
-      "id": 1,
-      "userId": 1,
-      "title": "Story Title",
-      "image": "imageurl.url",
-      "story": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "createdAt": "2022-11-11 11:11:11"
-    }
-  ]
+    "bio": "about me"
 }
 ```
 
@@ -155,24 +135,20 @@
 ```json
 
 {
-    "Stories": [
-        {
-            "Story": {
-                "userId": 1,
-                "story": "Story Body Goes Here",
-                "tag": "Education",
-                "title": "Story Title goes here",
-                "image": "url",
-                "createdAt": "mm/dd/yyyy",
-                "updatedAt": "mm/dd/yyyy"
-            },
-             "User": {
+    "User": {
                 "id": 1,
                 "firstName": "John",
-                "lastName": "Doe"
+                "lastName": "Doe",
+                "stories": [{
+                     "id": 2
+                     "story": "Story Body Goes Here",
+                     "tag": "Education",
+                     "title": "Story Title goes here",
+                     "image": "url",
+                     "createdAt": "mm/dd/yyyy",
+                     "updatedAt": "mm/dd/yyyy"
+                    }]
              }
-        }
-    ]
 }
 ```
 
