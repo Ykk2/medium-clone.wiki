@@ -24,10 +24,8 @@ Hard, a Medium clone, is a website platform where users can publish online blog 
 ## 4. Follows + Feed
 
 * Logged in users can follow other users.
-* Logged in users can view a personalized feed of stories from the users they follow.
 
 ## 5. Claps
 
-* Logged in users can clap/unclap a story.
-* Logged in users can clap/unclap a comment.
+* Logged in users can clap for a story.
 * All users can view how many claps a story or comment has.
