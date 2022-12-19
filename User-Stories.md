@@ -10,9 +10,8 @@
 ## 2. Stories
 
 * If I'm logged in, I an option to view all of my stories, with an option to edit/delete them and an option to add another story.
-* If I choose to add a story, I expect a redirect to a form page which requires a TITLE, STORY, and PICTURE input field. As well as a publish button in the header to submit the form. 
-* If I click to edit a story, I expect it to redirect to the same form page as adding a story, but with the input fields prepopulated with the previous information.  
-* If I choose to delete a story, I expect a confirmation modal to pop up which allows me to either cancel or delete. Cancel should just close the modal while the delete should render my personalized feed without the deleted story. 
+* If I choose to add a story, I expect a redirect to a form page which requires a TITLE, STORY, and PICTURE input field. As well as a publish button to submit the form. 
+* If I click to edit a story, I expect it to redirect to the same form page as adding a story, but with the input fields pre-populated with the previous information.  
 * Clicking on any story should redirect me to the specific story page with the story in the middle and the story's creator info on the right. 
 
 ## 3. Comments
@@ -20,8 +19,9 @@
 * While logged in and on a story's individual page, I should have an option to comment, which opens up a comment section with a comment box to submit new comments and the story's current comments rendered underneath. 
 * Once I submit my comment, the story's comments underneath should render with the new comment added to the bottom. 
 * If I am the creator of a comment, I should have a button that allows me to delete the comment and render the comments lists without the deleted comment included.
+*If I am the creator of a comment, I should have a button that allows me to submit an edited comment.
 
-## 4. Follows + Feed
+## 4. Follows
 
 * If I am logged in I expect to see a personalized feed of stories.
 * I expect this personalized feed to come with a sidebar that allows me to see my created stories, create a new story, as well as a drop down menu to log out. 
