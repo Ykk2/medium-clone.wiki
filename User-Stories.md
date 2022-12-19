@@ -1,10 +1,12 @@
 1. Home Page, Login, Signup, Logout
-The home page should include a header with options to sign up, log in, and access a feed of stories.
-When a user is logged in or has signed up, they should be directed to a personalized feed page with a header containing options to view their own stories, write a new one, and log out.
-When the user clicks the log in or sign up button, a modal form should appear that only allows the user to proceed if they successfully complete the form and pass its validators.
-If the user clicks the about page, they should be redirected to a page with information about the site and its creators.
-Upon logging in, the user should be redirected to their personalized feed page.
-When the user logs out, they should be redirected to the general home page.
+* The home page should include a header with options to sign up, log in, and access a feed of stories.
+* When a user is logged in or has signed up, they should be directed to a personalized feed page with a header containing options to view their own 
+ stories, write a new one, and log out.
+* When the user clicks the log in or sign up button, a modal form should appear that only allows the user to proceed if they successfully complete the 
+ form and pass its validators.
+* If the user clicks the about page, they should be redirected to a page with information about the site and its creators.
+* Upon logging in, the user should be redirected to their personalized feed page.
+* When the user logs out, they should be redirected to the general home page.
 2. Stories
 When logged in, the user should have the option to view all of their stories, with the ability to edit or delete them and add new ones.
 When the user chooses to add a story, they should be redirected to a form page that requires a title, story, and picture input field, as well as a publish button to submit the form.1. Home Page, Login, Signup, Logout
