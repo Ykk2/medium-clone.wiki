@@ -2,6 +2,8 @@
 
 Hard, a Medium clone, is a website platform where users can publish online blog content.
 
+# Current Features
+
 ## 1. New account creation, log in, log out, and demo login
 
 * Users can use a demo log in to try the site.
@@ -29,3 +31,21 @@ Hard, a Medium clone, is a website platform where users can publish online blog 
 
 * Logged in users can clap for a stories and responses as many times as they are willing to click.
 * All users can view how many claps a story or comment has.
+
+# Upcoming Features
+
+## 1) User information
+
+* User will be able to create/update their bio and add a profile image.
+
+## 2) Tags
+
+* Stories will be able to created with tags.
+
+## 3) Bookmarks
+
+* Users will be able to bookmark a story and create a reading list.
+
+## 4) Search 
+
+* Users will be able to search a story by tag, author name, and story title.
