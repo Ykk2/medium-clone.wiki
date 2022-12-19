@@ -1,4 +1,4 @@
-##Home Page, Login, Signup, Logout
+## Home Page, Login, Signup, Logout
 
 * The home page should include a header with options to sign up, log in, and access a feed of stories.
 
