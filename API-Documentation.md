@@ -272,44 +272,6 @@
         }
 ```
 
-### Get top 6 stories by number of claps
-
-* Require Authentication: False
-* Request
-     * Method: GET
-     * URL: /api/stories/trending
-     * Headers:
-          * Content-Type: application/json
-     * Body: None
-
-* Successful Response
-     * Status Code: 200
-     * Headers:
-          * Content-Type: application/json
-     * Body:
-```json
-{
-    "Stories": [
-        {
-            "Story": {
-                "UserId": 1,
-                "Story": "Story Body Goes Here",
-                "Tag": "Education",
-                "Title": "Story Title goes here",
-                "Image": "url",
-                "createdAt": "mm/dd/yyyy",
-                "updatedAt": "mm/dd/yyyy"
-            },
-             "User": {
-                "id": 1,
-                "firstName": "John",
-                "lastName": "Doe"
-             }
-        }
-    ]
-}
-```
-
 ### Create a new story
 
 * Require Authentication: True
@@ -404,66 +366,6 @@
 
 
 ## RESPONSES
-
-### Get all responses by story id
-
-* Require Authentication: False
-* Request
-     * Method: GET
-     * URL: /api/responses/:storyId
-     * Headers:
-          * Content-Type: application/json
-     * Body: None
-
-* Successful Response
-     * Status Code: 200
-     * Headers:
-          * Content-Type: application/json
-     * Body:
-```json
-{
-    "Responses": [
-        {
-            "id": 1,
-            "body": "body",
-            "userId" : "userId",
-            "storyId" : "storyId",
-            "createdAt" : "mm/dd/yyyy",
-            "updatedAt" : "mm/dd/yyyy"
-        }
-    ]
-}
-```
-
-### Get all responses by user id
-
-* Require Authentication: False
-* Request
-     * Method: GET
-     * URL: /api/responses/:userId
-     * Headers:
-           * Content-Type: application/json
-     * Body: None
-
-* Successful Response
-     * Status Code: 200
-     * Headers:
-          * Content-Type: application/json
-     * Body:
-```json
-{
-    "Responses": [
-        {
-            "id": 1,
-            "body": "body",
-            "userId" : "userId",
-            "storyId" : "storyId",
-            "createdAt" : "mm/dd/yyyy",
-            "updatedAt" : "mm/dd/yyyy"
-        }
-    ]
-}
-```
 
 ### Create a response by story id
 
@@ -654,57 +556,5 @@
     "userId" : 2,
     "createdAt" : "mm/dd/yyyy",
     "updatedAt" : "mm/dd/yyyy"
-}
-```
-
-### Delete claps by story id and user id
-
-* Require Authentication: True
-* Request
-     * Method: PUT
-          * URL:/api/claps/:storyId
-     * Body:
-```json
-{
-    "storyId" : 1,
-    "userId" : 2
-}
-```
-
-* Successful Response
-     * Status Code: 200
-     * Headers:
-          * Content-Type: application/json
-     * Body:
-```json
-{
-    "message" : "Successfully unclapped",
-    "statusCode" : 200
-}
-```
-
-### Delete claps by response id and user id
-
-* Require Authentication: True
-* Request
-     * Method: PUT
-     * URL: /api/claps/:userId
-     * Body:
-```json
-{
-    "userId" : 2,
-    "responseId" : 1
-}
-```
-
-* Successful Response
-     * Status Code: 200
-     * Headers:
-     * Content-Type: application/json
-     * Body:
-```json
-{
-    "message" : "Successfully unclapped",
-    "statusCode" : 200
 }
 ```
