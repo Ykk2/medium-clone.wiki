@@ -43,19 +43,19 @@
 
 ## Follows
 
-* When logged in, the user should be directed to a personalized feed of stories.
+* When logged in, the user should be directed to feed of stories.
 
-* The feed should include a sidebar with options to view the user's created stories, create a new story, and log out.
+* The feed should have an option to click on to view the full story.
 
-* The middle of the feed should display a list of stories with an option to filter the view to show only the stories of users that the user follows.
-
-* The right side of the feed should include a search bar and a list of Staff Picks featuring additional stories.
+* Once landing on the full story page, users have the option to follow/unfollow the author.
 
 
 ## Claps
 
-* Every individual page should display a counter tracking the number of claps and comments for that specific page.
+* Every individual page should display a counter tracking the number of claps for stories.
 
-* Each individual comment should also have its own counter.
+* Each individual comment should also have its own counter for claps.
 
 * When the user clicks the clap button, the number of claps should increase by one and the updated information should be displayed immediately.
+
+* Users are limited to 50 claps per comment/story.
