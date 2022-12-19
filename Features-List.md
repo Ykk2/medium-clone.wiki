@@ -32,6 +32,8 @@ Hard, a Medium clone, is a website platform where users can publish online blog 
 * Logged in users can clap for a stories and responses as many times as they are willing to click.
 * All users can view how many claps a story or comment has.
 
+
+
 # Upcoming Features
 
 ## 1) User information
