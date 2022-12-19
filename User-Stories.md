@@ -1,17 +1,15 @@
 ## Home Page, Login, Signup, Logout
 
-* The home page should include a header with options to sign up, log in, and access a feed of stories.
+* The home page should include a header with options to sign up, log in, and access to a profile page.
 
-* When a user is logged in or has signed up, they should be directed to a personalized feed page with a header containing options to view their own 
-  stories, write a new one, and log out.
+* When a user is logged in or has signed up, they should be directed to a page that displays a feed of all stories.
+
+* User has the ability to view their own stories, write a new one, and log out.
 
 * When the user clicks the log in or sign up button, a modal form should appear that only allows the user to proceed if they successfully complete the 
-  form 
-  and pass its validators.
+  form and pass its validators.
 
-* If the user clicks the about page, they should be redirected to a page with information about the site and its creators.
-
-* Upon logging in, the user should be redirected to their personalized feed page.
+* When the user clicks the about page, they should be redirected to a page with information about the site and its creators.
 
 * When the user logs out, they should be redirected to the general home page.
 
@@ -26,7 +24,7 @@
 * If the user clicks to edit a story, they should be redirected to the same form page as when adding a story, but with the input fields pre-populated 
   with the previous information.
 
-* Clicking on any story should redirect the user to a page displaying that specific story with the creator's information on the right.
+* Clicking on any story should redirect the user to a page displaying that specific story.
 
 
 ## Comments
@@ -43,11 +41,15 @@
 
 ## Follows
 
-* When logged in, the user should be directed to feed of stories.
+* When logged in, the user can see a feed of stories from the users the user follows in the profile page.
+
+* User has the ability to follow a another user by clicking the follow button located at the top of the page while viewing a specific story.
+
+* User has the ability to unfollow a user by clicking the unfollow button while viewing a specific story, or by navigating to the profile page and 
+  clicking on the "Following" icon to manage the followings.
 
 * The feed should have an option to click on to view the full story.
 
-* Once landing on the full story page, users have the option to follow/unfollow the author.
 
 
 ## Claps
@@ -58,4 +60,3 @@
 
 * When the user clicks the clap button, the number of claps should increase by one and the updated information should be displayed immediately.
 
-* Users are limited to 50 claps per comment/story.
